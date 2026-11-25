@@ -1,0 +1,25 @@
+# sample for config/config.yml in the invidious repo
+# the full list of options is in config/config.example.yml of invidious
+db:
+  user: kemal
+  password: change_me
+  host: localhost
+  port: 5432
+  dbname: invidious
+
+check_tables: true
+
+# must be changed, use a long random string
+hmac_key: "CHANGE_ME"
+
+domain:
+https_only: false
+
+# defaults for new users
+default_user_preferences:
+  locale: en-US
+  region: US
+  dark_mode: "auto"
+  autoplay: false
+  thin_mode: false
+  related_videos: true
