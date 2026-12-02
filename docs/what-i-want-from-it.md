@@ -41,6 +41,6 @@ Nothing in there is a guarantee. When YouTube blocks the server's address, the i
 
 ## where I built these
 
-The Android app `my-youtube` (a fork of PipePipe, not of Invidious) has: the blue dark theme, a comments button with a pull-up panel, local likes and dislikes with lists, an upload date filter with custom spans, and backup servers that ask Piped and Invidious when YouTube refuses a video. It is a separate repo, currently private. Its own docs list what works and what does not, including that age-restricted videos may still fail.
+The Android app [my-youtube](https://github.com/hadir-01/my-youtube) (a fork of PipePipe, not of Invidious) has: the blue dark theme, a comments button with a pull-up panel, local likes and dislikes with lists, an upload date filter with custom spans, and backup servers that ask Piped and Invidious when YouTube refuses a video. It is a separate repo (private at the moment, so the link only opens for me). Its own docs list what works and what does not, including that age-restricted videos may still fail.
 
 If I ever rebuild the Invidious fork itself, the table above is the to-do list.

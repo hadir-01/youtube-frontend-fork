@@ -20,7 +20,7 @@ Default settings for new users are set in config.yml. Text changes in the interf
 
 ## features
 
-The list of features I wanted, checked against what Invidious offers, is in docs/what-i-want-from-it.md. It is notes only, none of it is implemented in this repo.
+The list of features I wanted, checked against what Invidious offers, is in docs/what-i-want-from-it.md. It is notes only, none of it is implemented in this repo. The features I did build are in my Android app, [my-youtube](https://github.com/hadir-01/my-youtube).
 
 ## limits
 
