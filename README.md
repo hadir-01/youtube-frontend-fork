@@ -9,6 +9,7 @@ I lost my original files, so this repo does not have the fork code. It only has 
 | file | what |
 |---|---|
 | docs/invidious-fork.md | install, config and where changes are made |
+| docs/what-i-want-from-it.md | the features I want, which ones stock Invidious has, and which I built elsewhere |
 | config/invidious-config.sample.yml | sample config with placeholders |
 
 ## how it works
@@ -17,9 +18,14 @@ Invidious runs on your own machine or server and shows YouTube videos without th
 
 Default settings for new users are set in config.yml. Text changes in the interface need the source code and a new build.
 
+## features
+
+The list of features I wanted, checked against what Invidious offers, is in docs/what-i-want-from-it.md. It is notes only, none of it is implemented in this repo.
+
 ## limits
 
 - The sample config was not run. It follows the example file from the Invidious repo.
 - I do not remember which settings or which text I changed, or which install method I used.
 - The fork code itself is not in this repo.
 - YouTube sometimes blocks Invidious instances, so it can stop working.
+- What the feature notes say about Invidious comes from its example config, README and API docs. I did not run it.
